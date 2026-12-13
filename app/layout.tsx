@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#2aa693",
+  themeColor: "#ea580c",
 };
 
 export default function RootLayout({
@@ -49,6 +49,26 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <AppHeaderProvider>{children}</AppHeaderProvider>
+        <footer
+          style={{
+            padding: "16px 20px",
+            fontSize: 12,
+            color: "#6b7280",
+            borderTop: "1px solid #e5e7eb",
+            lineHeight: 1.8,
+          }}
+        >
+          これは政党チームみらいが運営しているものではありません。
+          本サイトは rs-vis（政府予算ビュー）のオープンソース（AGPL-3.0）を基にした世田谷区版「世田谷予算ビュー」です。
+          ソースコード：
+          <a href="https://github.com/takara45/rs-vis" style={{ color: "#ea580c" }}>
+            github.com/takara45/rs-vis
+          </a>
+          ／本家：
+          <a href="https://rs-vis.team-mir.ai/" style={{ color: "#ea580c" }}>
+            rs-vis.team-mir.ai
+          </a>
+        </footer>
         {isProductionAnalytics() ? (
           <SiteGoogleAnalytics gaId={googleAnalyticsMeasurementId()} />
         ) : null}
