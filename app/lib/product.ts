@@ -3,13 +3,13 @@
  * 名前を出す場所はすべてここを参照する（今後も変わる可能性があるため直書きしない）。
  * スキル（skills/rs-vis-data/SKILL.md）は Markdown なので手で揃える。
  */
-export const PRODUCT_NAME = '政府予算ビュー';
+export const PRODUCT_NAME = '世田谷予算ビュー';
 
 /**
  * 利用者に案内する本番の URL。依頼文・出典の書き方など、利用者が外へ貼る文はこれにそろえる
  * （プレビューやローカルでも、利用者が貼る先は本番。OGP・canonical は app/lib/site-url.ts の SITE_URL）。
  */
-export const PUBLIC_ORIGIN = 'https://rs-vis.team-mir.ai';
+export const PUBLIC_ORIGIN = 'https://rs-vis.vercel.app';
 
 /**
  * 利用者に書いてもらう出典。利用規約 第6条4項（app/terms/page.tsx）の条件
@@ -19,4 +19,4 @@ export const PUBLIC_ORIGIN = 'https://rs-vis.team-mir.ai';
  * /analyze・/ai（app/ai/route.ts）・MCP の instructions・スキル（skills/rs-vis-data/SKILL.md は手で揃える）が
  * 同じ文を案内する（tests/analyze-content.test.ts で確認）。
  */
-export const ATTRIBUTION_TEXT = `出典：チームみらい ${PRODUCT_NAME}（${PUBLIC_ORIGIN}）行政事業レビュー見える化サイト等を加工`;
+export const ATTRIBUTION_TEXT = `出典：${PRODUCT_NAME}（${PUBLIC_ORIGIN}）世田谷区「予算の見える化ボード」等を加工`;
